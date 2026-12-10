@@ -17,8 +17,18 @@ charges, and every step leaves a signed record for disputes.
   checks a mandate and a signed offer in a few lines.
 - **MCP server** (Apache-2.0) that lets an AI agent drive an OID4AC payment.
 
-The first public release, 0.1.0, is in preparation. Until it lands, the
-packages are not yet on npm, PyPI or the Go module proxy.
+## Install (0.1.0)
+
+| Package | Install |
+|---|---|
+| Python verifier | `pip install oid4pay-oid4ac` ([PyPI](https://pypi.org/project/oid4pay-oid4ac/)) |
+| Go verifier | `go get github.com/oid4pay/oid4ac-go@v0.1.0` ([oid4ac-go](https://github.com/OID4Pay/oid4ac-go)) |
+| Node verifier, browser bundle, MCP server, UI kit | from the [v0.1.0 GitHub release](https://github.com/OID4Pay/oid4pay/releases/tag/v0.1.0) |
+
+The npm packages are not on the npm registry yet. Each one installs from a
+tarball in the GitHub release; the release notes list the command for each.
+Source: [OID4Pay/oid4pay](https://github.com/OID4Pay/oid4pay) and
+[OID4Pay/oid4ac-go](https://github.com/OID4Pay/oid4ac-go).
 
 ## Links
 
